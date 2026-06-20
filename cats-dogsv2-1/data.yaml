@@ -1,0 +1,13 @@
+names:
+- cat
+- dog
+nc: 2
+roboflow:
+  license: CC BY 4.0
+  project: cats-dogsv2-p1fjm
+  url: https://universe.roboflow.com/anase4codes/cats-dogsv2-p1fjm/dataset/1
+  version: 1
+  workspace: anase4codes
+test: ../test/images
+train: ../train/images
+val: ../valid/images
